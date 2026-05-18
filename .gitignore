@@ -1,0 +1,20 @@
+# React
+node_modules/
+build/
+
+# ASP.NET
+bin/
+obj/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
